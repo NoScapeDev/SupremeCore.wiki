@@ -2,8 +2,8 @@
 
 | Command       | Description                                | Permission   |
 | ------------- | ------------------------------------------ | --------------------- |
-| /command1     | Description of command1                    | supremecore.command1  |
-| /command2     | Description of command2                    | supremecore.command2  |
+| /home <home>   | Teleport to a home.                    | supremecore.command1  |
+| /sethome <home>     | Set a new home.                    | supremecore.command2  |
 | /command3     | Description of command3                    | supremecore.command3  |
 |               |                                            |                       |
 |               |                                            |                       |
