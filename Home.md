@@ -5,9 +5,9 @@ SupremeCore stands as a need for any server type, offering essential features ta
 * Essential vibe commands (keeping the same aliases/known commands) 50+ commands.
 * Merge Function from the likes of essentials/cmi/sunlight.
 * Basic module options that can disable/enable everything.
-* Every single message in the core will be translatable.
+* Every single message is translatable.
 * !!No flatfiles!!, Multi Database Support.
-* Economy (with bank) *Vault hooked.
+* Economy (with bank) *Vault Required.
 * player teleportation functions; warps, homes etc.
 * Tab & Scoreboard.
 * Teams.
@@ -16,7 +16,7 @@ SupremeCore stands as a need for any server type, offering essential features ta
 * Chunk limiters.
 * World/Farm limiters.
 * Lag solutions.
-* PAPI support.
+* PlaceholderAPI(PAPI) support.
 
 **SupremeCore works with many different forks:**
 * Spigot/Bukkit
