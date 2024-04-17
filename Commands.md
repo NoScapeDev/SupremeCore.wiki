@@ -1,6 +1,6 @@
 # Commands
 
-| Command       | Description                                | Permission Required   |
+| Command       | Description                                | Permission   |
 | ------------- | ------------------------------------------ | --------------------- |
 | /command1     | Description of command1                    | supremecore.command1  |
 | /command2     | Description of command2                    | supremecore.command2  |
