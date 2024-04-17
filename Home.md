@@ -17,11 +17,11 @@ SupremeCore stands as a need for any server type, offering essential features ta
 * Lag solutions.
 * PAPI support.
 
-SupremeCore works with many different forks:
+**SupremeCore works with many different forks:**
 * Spigot/Bukkit
 * Paper
 * Pufferfish
 * Purpur
 
-Unsupported software:
+**Unsupported software:**
 * Folia
