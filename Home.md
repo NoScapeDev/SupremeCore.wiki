@@ -19,7 +19,7 @@ SupremeCore stands as a need for any server type, offering essential features ta
 * PlaceholderAPI(PAPI) support.
 
 Supported/Tested Versions:
-### Other version may work but not have been 100% tested in them ###
+__Other version may work but not have been 100% tested in them__
 * 1.16, 1.17, 1.18, 1.19, 1.20+, 1.20.4
 
 **SupremeCore works with many different forks:**
