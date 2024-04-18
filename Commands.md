@@ -7,7 +7,7 @@
 | /back         | Teleport to your last location.            | supremecore.command.back  |
 |               |                                            |                          |
 |               |                                            |                          |
-
+|               |                                            |                       |
 |               |                                            |                       |
 |               |                                            |                       |
 |               |                                            |                       |
