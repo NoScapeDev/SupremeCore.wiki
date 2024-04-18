@@ -36,6 +36,7 @@
 | /team setbase         | Set your teams base. ***LEADER***            | supremecore.command.team |
 | /team transfer [player] | Transfer teams ownership. ***LEADER***            | supremecore.command.team |
 | /team base         | Teleport To your teams base          | supremecore.command.team |
+| /teamchat [message] | Sends a message to your team.          | supremecore.command.team |
 |               |                                            |                       |
 |               |                                            |                       |
 |               |                                            |                       |
