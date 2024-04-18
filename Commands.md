@@ -24,11 +24,11 @@
 | /fly - [player]         | Toggle flight on/off.           | supremecore.command.fly |
 | /gamemode [mode] [player]         | Change your gamemode.           | supremecore.command.gamemode |
 | /heal - [player]       | Heal your hearts/food level.           | supremecore.command.heal, supremecore.command.heal.other |
-|               |                                            |                       |
-|               |                                            |                       |
-|               |                                            |                       |
-|               |                                            |                       |
-|               |                                            |                       |
+| Teams:      |                                 |              |
+| /fly - [player]         | Toggle flight on/off.           | supremecore.command.fly |
+| /fly - [player]         | Toggle flight on/off.           | supremecore.command.fly |
+| /fly - [player]         | Toggle flight on/off.           | supremecore.command.fly |
+| /fly - [player]         | Toggle flight on/off.           | supremecore.command.fly |
 |               |                                            |                       |
 |               |                                            |                       |
 |               |                                            |                       |
