@@ -24,11 +24,18 @@
 | /fly - [player]         | Toggle flight on/off.           | supremecore.command.fly |
 | /gamemode [mode] [player]         | Change your gamemode.           | supremecore.command.gamemode |
 | /heal - [player]       | Heal your hearts/food level.           | supremecore.command.heal, supremecore.command.heal.other |
-| Teams:      |                                 |              |
-| /fly - [player]         | Toggle flight on/off.           | supremecore.command.fly |
-| /fly - [player]         | Toggle flight on/off.           | supremecore.command.fly |
-| /fly - [player]         | Toggle flight on/off.           | supremecore.command.fly |
-| /fly - [player]         | Toggle flight on/off.           | supremecore.command.fly |
+| **Teams:**      |                                 |              |
+| /team help         | For team help page.           | supremecore.command.team |
+| /team create [name]         | Create a new team.           | supremecore.command.team |
+| /team disband        | Delete your team. ***LEADER***           | supremecore.command.team |
+| /team info [team]         | Get info of a team.           | supremecore.command.team |
+| /team accept [team]         | Accept a team invite.           | supremecore.command.team |
+| /team settag [tag]         | Set your teams tag. ***LEADER***          | supremecore.command.team |
+| /team invite [player]         | Invite a player. ***LEADER***            | supremecore.command.team |
+| /team kick [player]         | kick a player. ***LEADER***            | supremecore.command.team |
+| /team setbase         | Set your teams base. ***LEADER***            | supremecore.command.team |
+| /team transfer [player] | Transfer teams ownership. ***LEADER***            | supremecore.command.team |
+| /team base         | Teleport To your teams base          | supremecore.command.team |
 |               |                                            |                       |
 |               |                                            |                       |
 |               |                                            |                       |
